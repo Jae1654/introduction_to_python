@@ -1,0 +1,27 @@
+# 비밀 정보: 실제 키가 들어 있는 .env 는 절대 커밋하지 않는다 (.env.example 만 커밋)
+.env
+.env.*
+!.env.example
+
+# uv 가상환경 / 파이썬 캐시
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# 노트북 자동 저장본
+.ipynb_checkpoints/
+
+# 원천 수집 데이터 (용량·라이선스 문제로 커밋하지 않음. 강의용 샘플은 data/ 바로 아래에 둔다)
+data/raw/
+
+# 실습 결과물 (각자 노트북 실행 시 생성됨)
+output/*
+!output/.gitkeep
+
+# OS / 에디터
+.DS_Store
+.vscode/
+.idea/

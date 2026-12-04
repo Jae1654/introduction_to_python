@@ -1,0 +1,26 @@
+[project]
+name = "python-for-analysts"
+version = "0.1.0"
+description = "데이터 분석가를 위한 3시간 파이썬 강의 자료"
+readme = "README.md"
+authors = [{ name = "Yunjae Cho" }]
+requires-python = ">=3.12,<3.13"   # 강의 기준: Python 3.12 (uv 가 3.12 를 자동 설치)
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2,<3.2",            # 강의 기준: pandas 3.1
+    "pyarrow>=26.0.1",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "seaborn>=0.13.2",
+    "statsmodels>=0.15.0",
+    "tabulate>=0.10.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.7",
+    "nbconvert>=7.17.2",
+]
